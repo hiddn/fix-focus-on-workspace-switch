@@ -4,7 +4,7 @@
 gnomeversion := $(shell git rev-parse --abbrev-ref HEAD)
 
 ifeq ($(gnomeversion), main)
-	gnomeversion := 45-46
+	gnomeversion := 45-51
 endif
 
 ifeq ($(gnomeversion), gnome44_and_older)
